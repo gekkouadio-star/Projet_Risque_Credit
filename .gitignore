@@ -1,0 +1,17 @@
+# Environnements virtuels
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Données (Optionnel : si ton CSV est très lourd, on évite de le mettre sur GitHub)
+# portefeuille_credit.csv
